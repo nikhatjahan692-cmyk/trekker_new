@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping & Delivery</title>
+
+    <!-- SAME CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .page-container {
+            width: 70%;
+            margin: 80px auto;
+            line-height: 1.6;
+        }
+
+        .page-container h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div id="header"></div>
+
+<!-- CONTENT -->
+<div class="page-container">
+    <h1>Shipping & Delivery</h1>
+
+    <div class="section">
+        <h3>Delivery Time</h3>
+        <p>Orders are delivered within 3–7 working days across India.</p>
+    </div>
+
+    <div class="section">
+        <h3>Shipping Charges</h3>
+        <p>Free shipping on all prepaid orders. COD charges may apply.</p>
+    </div>
+
+    <div class="section">
+        <h3>Order Processing</h3>
+        <p>Orders are processed within 24–48 hours after confirmation.</p>
+    </div>
+
+    <div class="section">
+        <h3>Tracking Orders</h3>
+        <p>You will receive tracking details via email or SMS once shipped.</p>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div id="footer"></div>
+
+<!-- LOAD HEADER + FOOTER -->
+<script>
+fetch("header.html")
+    .then(res => res.text())
+    .then(data => document.getElementById("header").innerHTML = data);
+
+fetch("footer.html")
+    .then(res => res.text())
+    .then(data => document.getElementById("footer").innerHTML = data);
+</script>
+
+</body>
+</html>

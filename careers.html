@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | Trekker</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .hero {
+            background: url('images/banner2.jpg') center/cover no-repeat;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.35);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            font-family: serif;
+        }
+
+        .career-section {
+            max-width: 1000px;
+            margin: 100px auto;
+            padding: 0 30px;
+            text-align: center;
+        }
+
+        .career-section h2 {
+            font-size: 3rem;
+            font-family: serif;
+            margin-bottom: 30px;
+        }
+
+        .career-section p {
+            color: #555;
+            line-height: 2;
+            margin-bottom: 60px;
+        }
+
+        .job-card {
+            border: 1px solid #ddd;
+            padding: 35px;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .job-card h3 {
+            font-size: 1.8rem;
+            font-family: serif;
+            margin-bottom: 10px;
+        }
+
+        .apply-btn {
+            background: black;
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div id="header-placeholder"></div>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Careers</h1>
+        <p>Join the people behind the journey.</p>
+    </div>
+</section>
+
+<section class="career-section">
+    <h2>Grow With Trekker</h2>
+    <p>
+        We are always looking for passionate minds in design, branding,
+        ecommerce, and customer experience.
+    </p>
+
+    <div class="job-card">
+        <h3>Frontend Developer</h3>
+        <p>Build beautiful and responsive digital experiences.</p>
+        <button class="apply-btn">Apply Now</button>
+    </div>
+
+    <div class="job-card">
+        <h3>UI/UX Designer</h3>
+        <p>Create seamless and premium customer journeys.</p>
+        <button class="apply-btn">Apply Now</button>
+    </div>
+
+    <div class="job-card">
+        <h3>Marketing Associate</h3>
+        <p>Help shape the voice and story of Trekker.</p>
+        <button class="apply-btn">Apply Now</button>
+    </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script>
+fetch('header.html')
+.then(res => res.text())
+.then(data => document.getElementById('header-placeholder').innerHTML = data);
+
+fetch('footer.html')
+.then(res => res.text())
+.then(data => document.getElementById('footer-placeholder').innerHTML = data);
+</script>
+
+</body>
+</html>

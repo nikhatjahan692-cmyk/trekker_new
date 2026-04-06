@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Account | Trekker</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  
+  <style>
+    .account-container {
+      max-width: 900px;
+      margin: 100px auto;
+      padding: 0 20px;
+    }
+    .account-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .account-header h1 {
+      font-family: "Playfair Display";
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    .account-header p {
+      color: #64748b;
+    }
+    
+    .account-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+    
+    .card {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .card h2 {
+      font-size: 20px;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    
+    .order-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+    .order-table th {
+      color: #64748b;
+      font-weight: 500;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .order-table td {
+      padding: 15px 0;
+      border-bottom: 1px solid #f1f5f9;
+      vertical-align: top;
+    }
+    .order-table tr:last-child td {
+      border-bottom: none;
+    }
+    
+    .badge {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 500;
+      text-transform: uppercase;
+    }
+    .badge.pending { background: #e2e8f0; color: #475569; }
+    .badge.shipped { background: #dbeafe; color: #1e3a8a; }
+    .badge.delivered { background: #d1fae5; color: #065f46; }
+
+    .loader {
+      text-align: center;
+      padding: 40px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- GLOBAL HEADER -->
+  <div id="header"></div>
+
+  <!-- ACCOUNT PAGE -->
+  <section class="account-container">
+    <div class="account-header">
+      <h1>My Account</h1>
+      <p id="profileEmail">Loading profile...</p>
+    </div>
+
+    <div class="account-grid">
+      <!-- Order History -->
+      <div class="card">
+        <h2>Order History</h2>
+        
+        <table class="order-table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Date</th>
+              <th>Items</th>
+              <th>Total</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="ordersTableBody">
+            <tr>
+              <td colspan="5">
+                <div class="loader">Loading your orders...</div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- GLOBAL FOOTER -->
+  <div id="footer"></div>
+
+  <script src="js/script.js?v=692"></script>
+  <script type="module" src="js/account.js?v=692"></script>
+</body>
+</html>

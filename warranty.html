@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Warranty - TREKKER</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+.warranty-container {
+    max-width: 850px;
+    margin: 120px auto;
+    padding: 0 20px;
+}
+
+.warranty-container h1 {
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.warranty-subtext {
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.warranty-card {
+    background: #f7f7f7;
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+.warranty-section h3 {
+    margin-bottom: 10px;
+}
+
+.warranty-section ul {
+    padding-left: 18px;
+    color: #555;
+}
+
+.warranty-section li {
+    margin-bottom: 8px;
+}
+
+.divider {
+    height: 1px;
+    background: #e0e0e0;
+    margin: 40px 0;
+}
+
+.warranty-note {
+    margin-top: 30px;
+    color: #555;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER LOAD -->
+<div id="header"></div>
+
+<!-- MAIN CONTENT -->
+<section class="warranty-container">
+
+<h1>Warranty</h1>
+<p class="warranty-subtext">
+Designed for durability. Backed by trust.
+</p>
+
+<div class="warranty-card">
+<h3>1-Year Warranty Coverage</h3>
+<p>
+All TREKKER bags are covered under a 12-month warranty against manufacturing defects.
+</p>
+</div>
+
+<div class="divider"></div>
+
+<div class="warranty-section">
+
+<h3>What’s Covered</h3>
+<ul>
+<li>Manufacturing defects</li>
+<li>Stitching issues</li>
+<li>Zippers and hardware faults</li>
+</ul>
+
+<div class="divider"></div>
+
+<h3>What’s Not Covered</h3>
+<ul>
+<li>Normal wear and tear</li>
+<li>Damage due to misuse</li>
+<li>Accidental or water damage</li>
+</ul>
+
+<p class="warranty-note">
+For warranty claims, please contact our support team with proof of purchase.
+</p>
+
+</div>
+
+</section>
+
+<!-- FOOTER LOAD -->
+<div id="footer"></div>
+
+<!-- SCRIPT TO LOAD HEADER & FOOTER -->
+<script>
+fetch('header.html')
+  .then(res => res.text())
+  .then(data => document.getElementById('header').innerHTML = data);
+
+fetch('footer.html')
+  .then(res => res.text())
+  .then(data => document.getElementById('footer').innerHTML = data);
+</script>
+
+</body>
+</html>

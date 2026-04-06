@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gift Services | Trekker</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .gift-hero {
+            background: url('images/banner2.jpg') center/cover no-repeat;
+            height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .gift-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.35);
+        }
+
+        .gift-hero-content {
+            position: relative;
+            z-index: 2;
+            color: white;
+            text-align: center;
+        }
+
+        .gift-hero-content h1 {
+            font-size: 4rem;
+            font-family: serif;
+            margin-bottom: 10px;
+        }
+
+        .gift-section {
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 0 60px;
+        }
+
+        .gift-title {
+            text-align: center;
+            font-size: 3rem;
+            font-family: serif;
+            margin-bottom: 50px;
+        }
+
+        .gift-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+            margin-bottom: 70px;
+        }
+
+        .gift-card {
+            border: 1px solid #ddd;
+            padding: 35px;
+            background: white;
+            text-align: center;
+            transition: 0.3s ease;
+        }
+
+        .gift-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .gift-card h3 {
+            font-size: 1.8rem;
+            font-family: serif;
+            margin-bottom: 15px;
+        }
+
+        .gift-card p {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .gift-form {
+            border: 1px solid #ddd;
+            padding: 45px;
+            background: white;
+        }
+
+        .gift-form h2 {
+            font-size: 2rem;
+            font-family: serif;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .gift-btn {
+            background: black;
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .gift-btn:hover {
+            opacity: 0.85;
+        }
+
+        @media(max-width: 768px) {
+            .gift-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gift-hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .gift-title {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Hero -->
+    <section class="gift-hero">
+        <div class="gift-hero-content">
+            <h1>Gift Services</h1>
+            <p>Thoughtfully wrapped elegance for every special occasion.</p>
+        </div>
+    </section>
+
+    <!-- Main Section -->
+    <section class="gift-section">
+        <h2 class="gift-title">Our Gift Services</h2>
+
+        <div class="gift-grid">
+            <div class="gift-card">
+                <h3>Premium Wrapping</h3>
+                <p>Elegant gift wrapping with our signature luxury packaging.</p>
+            </div>
+
+            <div class="gift-card">
+                <h3>Personal Note</h3>
+                <p>Add a heartfelt personalized message for your loved ones.</p>
+            </div>
+
+            <div class="gift-card">
+                <h3>Scheduled Delivery</h3>
+                <p>Choose a preferred delivery date for special occasions.</p>
+            </div>
+        </div>
+
+        <!-- Gift Request Form -->
+        <form class="gift-form">
+            <h2>Request Gift Service</h2>
+
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label>Order ID</label>
+                <input type="text" placeholder="Enter your order number">
+            </div>
+
+            <div class="form-group">
+                <label>Gift Type</label>
+                <select>
+                    <option>Birthday</option>
+                    <option>Anniversary</option>
+                    <option>Festival</option>
+                    <option>Special Occasion</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Gift Message</label>
+                <textarea placeholder="Write your personalized note..."></textarea>
+            </div>
+
+            <button type="submit" class="gift-btn">Submit Request</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+        fetch('header.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('header-placeholder').innerHTML = data;
+            });
+
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-placeholder').innerHTML = data;
+            });
+    </script>
+
+</body>
+</html>

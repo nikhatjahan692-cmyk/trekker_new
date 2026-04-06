@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Shop All | Trekker</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+/* SHOP PAGE */
+
+.shop-container{
+display:flex;
+padding:60px 50px;
+gap:40px;
+}
+
+.filters{width:220px;}
+.filters h3{font-family:"Playfair Display";margin-bottom:20px;}
+.filter-group{margin-bottom:30px;}
+.filter-group h4{font-size:14px;margin-bottom:10px;}
+.filter-group label{display:block;margin-bottom:8px;font-size:13px;cursor:pointer;}
+
+.shop-grid{
+flex:1;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+}
+
+.shop-product img{
+width:100%;
+height:320px;
+object-fit:contain;
+transition:.3s;
+}
+
+.shop-product:hover img{transform:scale(1.05);}
+
+.shop-info{margin-top:10px;}
+.shop-info p{font-size:14px;}
+.shop-info span{font-size:13px;color:#555;}
+
+.shop-product button{
+margin-top:10px;
+padding:8px 18px;
+border:1px solid black;
+background:black;
+color:white;
+font-size:12px;
+cursor:pointer;
+}
+
+.shop-product button:hover{
+background:white;
+color:black;
+}
+
+.sort-bar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+border-bottom:1px solid #eee;
+}
+
+.sort-bar select{
+padding:6px;
+border:1px solid #ccc;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<div class="sort-bar">
+<h2>Shop All Bags</h2>
+
+<select id="sortSelect">
+<option value="newest">Newest</option>
+<option value="low">Price Low to High</option>
+<option value="high">Price High to Low</option>
+<option value="bestseller">Best Seller</option>
+</select>
+</div>
+
+<div class="shop-container">
+
+<div class="filters">
+
+<h3>Filters</h3>
+
+<div class="filter-group">
+<h4>Category</h4>
+<label><input type="checkbox" value="shoulder"> Shoulder Bags</label>
+<label><input type="checkbox" value="mini"> Mini Bags</label>
+<label><input type="checkbox" value="sling"> Sling Bags</label>
+<label><input type="checkbox" value="party"> Party Bags</label>
+</div>
+
+<div class="filter-group">
+<h4>Price</h4>
+<label><input type="checkbox" value="under2000"> Under ₹2000</label>
+<label><input type="checkbox" value="2000-4000"> ₹2000-₹4000</label>
+<label><input type="checkbox" value="4000-6000"> ₹4000-₹6000</label>
+<label><input type="checkbox" value="6000plus"> ₹6000+</label>
+</div>
+
+<div class="filter-group">
+<h4>Color</h4>
+<label><input type="checkbox" value="black"> Black</label>
+<label><input type="checkbox" value="brown"> Brown</label>
+<label><input type="checkbox" value="beige"> Beige</label>
+<label><input type="checkbox" value="red"> Red</label>
+</div>
+
+</div>
+
+<div class="shop-grid" id="productGrid"></div>
+
+</div>
+
+<div id="pagination" style="text-align:center; margin:40px 0;"></div>
+
+<div id="cartDrawer" class="cart-drawer">
+<div class="cart-header">
+<h3 id="cartTitle">Your Cart</h3>
+<span class="close-cart" onclick="closeCart()">✕</span>
+</div>
+
+<div class="cart-content">
+<p>Your cart is empty</p>
+<button class="cart-btn">Explore Products</button>
+</div>
+</div>
+
+<script src="js/script.js"></script>
+
+<div id="footer"></div>
+
+<script type="module" src="js/shop.js"></script>
+
+</body>
+</html>

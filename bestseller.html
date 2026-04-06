@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Best Sellers | Trekker</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+/* HERO */
+
+.best-hero{
+height:55vh;
+background:url("images/best-hero.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+}
+
+.best-hero::after{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.35);
+top:0;
+left:0;
+}
+
+.best-hero-text{
+position:relative;
+color:white;
+}
+
+.best-hero-text h1{
+font-family:"Playfair Display";
+font-size:55px;
+margin-bottom:10px;
+}
+
+.best-hero-text p{
+font-size:16px;
+}
+
+
+/* PRODUCT GRID */
+
+.best-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+padding:80px 60px;
+}
+
+.best-product{
+position:relative;
+text-align:center;
+}
+
+.best-product img{
+width:100%;
+height:320px;
+object-fit:contain;
+transition:.3s;
+}
+
+.best-product:hover img{
+transform:scale(1.05);
+}
+
+.badge{
+position:absolute;
+top:10px;
+left:10px;
+background:black;
+color:white;
+font-size:11px;
+padding:4px 8px;
+}
+
+.best-product p{
+margin-top:10px;
+font-size:14px;
+}
+
+.best-product span{
+font-size:13px;
+color:#555;
+}
+
+.best-product button{
+margin-top:10px;
+padding:8px 18px;
+border:1px solid black;
+background:black;
+color:white;
+font-size:12px;
+cursor:pointer;
+}
+
+.best-product button:hover{
+background:white;
+color:black;
+}
+
+.best-product span {
+    display: block;
+    margin-top: 5px;
+}
+
+.best-product button {
+    display: block;
+    margin: 10px auto 0;
+}
+
+
+/* WHY SECTION */
+
+.why-best{
+padding:80px 60px;
+background:#f7f7f7;
+text-align:center;
+}
+
+.why-best h2{
+font-family:"Playfair Display";
+margin-bottom:30px;
+}
+
+.why-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+}
+
+.why-card{
+padding:20px;
+}
+
+.why-card h3{
+margin-bottom:10px;
+font-family:"Playfair Display";
+}
+
+.why-card p{
+font-size:14px;
+color:#666;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- GLOBAL HEADER -->
+<div id="header"></div>
+
+
+<!-- HERO -->
+
+<section class="best-hero">
+
+<div class="best-hero-text">
+
+<h1>Best Sellers</h1>
+<p>Our most loved bags</p>
+
+</div>
+
+</section>
+
+
+<!-- BEST SELLERS -->
+
+<section class="best-grid" id="bestGrid">
+    <p style="text-align:center; grid-column:span 4;">Loading Best Sellers...</p>
+</section>
+
+<!-- WHY SECTION -->
+
+<section class="why-best">
+
+<h2>Why Customers Love Trekker</h2>
+
+<div class="why-grid">
+
+<div class="why-card">
+<h3>Premium Materials</h3>
+<p>Crafted with durable materials designed for everyday use.</p>
+</div>
+
+<div class="why-card">
+<h3>Timeless Design</h3>
+<p>Minimal silhouettes that never go out of style.</p>
+</div>
+
+<div class="why-card">
+<h3>Everyday Comfort</h3>
+<p>Designed to move with you wherever your day takes you.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<script src="js/script.js?v=692"></script>
+<script type="module" src="js/bestseller.js?v=692"></script>
+
+<!-- GLOBAL FOOTER -->
+<div id="footer"></div>
+
+</body>
+
+</html>

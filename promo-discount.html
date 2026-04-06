@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promo Codes & Discounts | Treker</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .promo-hero {
+            background: url('images/banner2.jpg') center/cover no-repeat;
+            height: 55vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .promo-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.35);
+        }
+
+        .promo-hero-content {
+            position: relative;
+            text-align: center;
+            color: white;
+            z-index: 2;
+        }
+
+        .promo-hero-content h1 {
+            font-size: 4rem;
+            font-family: serif;
+            margin-bottom: 10px;
+        }
+
+        .promo-hero-content p {
+            font-size: 1.1rem;
+        }
+
+        .promo-section {
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 0 60px;
+        }
+
+        .promo-title {
+            text-align: center;
+            font-size: 3rem;
+            font-family: serif;
+            margin-bottom: 60px;
+        }
+
+        .promo-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+        .promo-card {
+            padding: 40px;
+            border: 1px solid #ddd;
+            background: #fff;
+            transition: 0.3s ease;
+        }
+
+        .promo-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .promo-card h3 {
+            font-size: 2rem;
+            font-family: serif;
+            margin-bottom: 20px;
+        }
+
+        .promo-code {
+            font-size: 1.2rem;
+            font-weight: 600;
+            display: inline-block;
+            border-bottom: 1px solid black;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+
+        .promo-card p {
+            color: #555;
+            line-height: 1.8;
+            font-size: 1rem;
+        }
+
+        @media(max-width: 768px) {
+            .promo-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .promo-hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .promo-title {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Hero Section -->
+    <section class="promo-hero">
+        <div class="promo-hero-content">
+            <h1>Offers & Discounts</h1>
+            <p>Exclusive deals crafted for your everyday elegance.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="promo-section">
+        <h2 class="promo-title">Current Promo Codes</h2>
+
+        <div class="promo-grid">
+            <div class="promo-card">
+                <h3>Welcome Offer</h3>
+                <div class="promo-code">WELCOME10</div>
+                <p>
+                    Enjoy 10% off on your first order with Treker.
+                    A perfect start to your luxury collection.
+                </p>
+            </div>
+
+            <div class="promo-card">
+                <h3>Season Special</h3>
+                <div class="promo-code">TREKER20</div>
+                <p>
+                    Get 20% off selected bestsellers and seasonal must-haves.
+                </p>
+            </div>
+
+            <div class="promo-card">
+                <h3>Festive Sale</h3>
+                <div class="promo-code">FEST25</div>
+                <p>
+                    Celebrate in style with up to 25% off premium collections.
+                </p>
+            </div>
+
+            <div class="promo-card">
+                <h3>Student Exclusive</h3>
+                <div class="promo-code">STUDENT15</div>
+                <p>
+                    Verified students receive 15% off on all bags and accessories.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+        fetch('header.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('header-placeholder').innerHTML = data;
+            });
+
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-placeholder').innerHTML = data;
+            });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- GLOBAL HEADER -->
+<div id="header"></div>
+
+
+<section style="padding:100px 5%; display:flex; gap: 40px; justify-content: center; flex-wrap: wrap; margin-top:20px;">
+  <div style="flex: 1; min-width: 300px; max-width: 500px;">
+    <img id="productImage" src="https://via.placeholder.com/500" alt="Product Image" style="width:100%; border-radius: 12px; object-fit: cover;">
+  </div>
+  
+  <div style="flex: 1; min-width: 300px; max-width: 500px;text-align:left;">
+    <span id="productCategory" class="badge" style="background: #e2e8f0; padding: 5px 10px; border-radius: 4px; font-size: 12px; text-transform: uppercase;">Category</span>
+    <h1 id="productTitle" style="font-family:'Playfair Display'; font-size: 36px; margin: 15px 0;">Loading Product...</h1>
+    <h3 id="productPrice" style="color: #64748b; font-size: 24px; font-weight: 500; margin-bottom: 20px;">Rs. 0</h3>
+    
+    <div style="margin-bottom: 25px;">
+      <p style="font-weight: 500; font-size: 14px; margin-bottom: 8px;">Color</p>
+      <div style="display:flex; align-items:center; gap: 10px;">
+        <span id="productColorDot" style="display:inline-block; width: 24px; height: 24px; border-radius: 50%; border:1px solid #ddd;"></span>
+        <span id="productColorText" style="text-transform: capitalize; font-size: 14px; color: #64748b;">Black</span>
+      </div>
+    </div>
+    
+    <p style="color: #777; font-size: 14px; line-height: 1.6; margin-bottom: 30px;">
+      A signature piece from Trekker Bags. Designed for everyday functionality with a focus on timeless elegance. Perfect for keeping your essentials organized while you are on the go.
+    </p>
+
+    <button id="addToCartBtn" style="padding: 15px 30px; background: black; color: white; border: none; font-size: 16px; cursor: pointer; border-radius: 4px; width: 100%; transition: background 0.3s;" disabled>Loading...</button>
+  </div>
+</section>
+
+<!-- GLOBAL FOOTER -->
+<div id="footer"></div>
+
+<script src="js/script.js"></script>
+<script type="module" src="js/product.js"></script>
+
+</body>
+</html>

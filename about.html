@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>About Us | Trekker</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+/* ABOUT HERO */
+
+.about-hero{
+height:60vh;
+background:url("images/about-hero.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+}
+
+.about-hero::after{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:url("images/about-hero.jpg") center/cover no-repeat;
+display:flex;
+background:rgba(0,0,0,0.35);
+top:0;
+left:0;
+}
+
+.about-hero-text{
+position:relative;
+color:white;
+}
+
+.about-hero-text h1{
+font-family:"Playfair Display";
+font-size:55px;
+margin-bottom:10px;
+}
+
+.about-hero-text p{
+font-size:16px;
+}
+
+
+/* STORY SECTION */
+
+.story{
+padding:80px 60px;
+max-width:900px;
+margin:auto;
+text-align:center;
+}
+
+.story h2{
+font-family:"Playfair Display";
+font-size:32px;
+margin-bottom:20px;
+}
+
+.story p{
+line-height:1.8;
+color:#555;
+}
+
+
+/* VALUES */
+
+.values{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+padding:60px;
+text-align:center;
+}
+
+.value-card{
+padding:20px;
+}
+
+.value-icon{
+font-size:35px;
+margin-bottom:10px;
+}
+
+.value-card h3{
+font-family:"Playfair Display";
+margin-bottom:10px;
+}
+
+.value-card p{
+font-size:14px;
+color:#666;
+}
+
+
+/* IMAGE SECTION */
+
+.about-image{
+padding:80px 0;
+}
+
+.about-image img{
+width:100%;
+height:500px;
+object-fit:cover;
+}
+
+
+/* WHY TREKKER */
+
+.why{
+padding:80px 60px;
+text-align:center;
+max-width:800px;
+margin:auto;
+}
+
+.why h2{
+font-family:"Playfair Display";
+margin-bottom:20px;
+}
+
+.why p{
+color:#555;
+line-height:1.8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- GLOBAL HEADER -->
+<div id="header"></div>
+
+
+<!-- HERO -->
+
+<section class="about-hero">
+
+  <div class="about-hero-text">
+    <h1>About Trekker</h1>
+    <p>Designed for everyday journeys.</p>
+  </div>
+
+</section>
+
+
+<!-- STORY -->
+
+<section class="story">
+
+<h2>Our Story</h2>
+
+<p>
+Trekker was created with a simple vision — to design bags that blend
+style, functionality, and everyday comfort. We believe that a bag is
+more than an accessory; it's a companion that carries your stories,
+your journeys, and your ambitions.
+
+Our designs focus on modern minimalism, premium materials, and
+timeless silhouettes that fit seamlessly into your lifestyle.
+</p>
+
+</section>
+
+
+<!-- VALUES -->
+
+<section class="values">
+
+<div class="value-card">
+<div class="value-icon">🎒</div>
+<h3>Function First</h3>
+<p>Every Trekker bag is designed to be practical for everyday use.</p>
+</div>
+
+<div class="value-card">
+<div class="value-icon">✨</div>
+<h3>Timeless Design</h3>
+<p>We focus on designs that never go out of style.</p>
+</div>
+
+<div class="value-card">
+<div class="value-icon">🌱</div>
+<h3>Better Materials</h3>
+<p>We prioritize durable and responsibly sourced materials.</p>
+</div>
+
+</section>
+
+
+<!-- IMAGE SECTION -->
+
+<section class="about-image">
+
+<img src="images/about.jpg">
+
+</section>
+
+
+<!-- WHY TREKKER -->
+
+<section class="why">
+
+<h2>Why Trekker?</h2>
+
+<p>
+Our mission is simple — create bags that elevate everyday life.
+From city commutes to weekend adventures, Trekker bags are crafted
+to move with you wherever life takes you.
+</p>
+
+</section>
+
+
+<script src="js/script.js"></script>
+
+<!-- GLOBAL FOOTER -->
+<div id="footer"></div>
+
+</body>
+
+</html>

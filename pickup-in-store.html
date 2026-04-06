@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pick Up In Store | Trekker</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .pickup-hero {
+            background: url('images/banner2.jpg') center/cover no-repeat;
+            height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .pickup-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.35);
+        }
+
+        .pickup-hero-content {
+            position: relative;
+            z-index: 2;
+            color: white;
+            text-align: center;
+        }
+
+        .pickup-hero-content h1 {
+            font-size: 4rem;
+            font-family: serif;
+            margin-bottom: 10px;
+        }
+
+        .pickup-section {
+            max-width: 1100px;
+            margin: 100px auto;
+            padding: 0 60px;
+        }
+
+        .pickup-title {
+            text-align: center;
+            font-size: 3rem;
+            font-family: serif;
+            margin-bottom: 50px;
+        }
+
+        .pickup-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .pickup-card,
+        .pickup-form {
+            border: 1px solid #ddd;
+            padding: 40px;
+            background: white;
+        }
+
+        .pickup-card h2,
+        .pickup-form h2 {
+            font-size: 2rem;
+            font-family: serif;
+            margin-bottom: 20px;
+        }
+
+        .pickup-card p {
+            color: #555;
+            line-height: 2;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+        }
+
+        .pickup-btn {
+            background: black;
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .pickup-btn:hover {
+            opacity: 0.85;
+        }
+
+        @media(max-width: 768px) {
+            .pickup-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pickup-hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .pickup-title {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Hero -->
+    <section class="pickup-hero">
+        <div class="pickup-hero-content">
+            <h1>Pick Up In Store</h1>
+            <p>Reserve online and collect at your convenience.</p>
+        </div>
+    </section>
+
+    <!-- Main Section -->
+    <section class="pickup-section">
+        <h2 class="pickup-title">Store Collection</h2>
+
+        <div class="pickup-grid">
+            <!-- Store Info -->
+            <div class="pickup-card">
+                <h2>Store Details</h2>
+                <p><strong>Location:</strong> Ventura Enterprises</p>
+                <p>L.B.S. Marg, Naik Nagar,<br>
+                Near Sangam Hotel, Sion,<br>
+                Mumbai - 400022</p>
+                <p><strong>Phone:</strong> 24044887 / 24079681</p>
+                <p><strong>Mobile:</strong> 9821065099</p>
+                <p><strong>Pickup Hours:</strong> 10:00 AM – 8:00 PM</p>
+            </div>
+
+            <!-- Pickup Form -->
+            <form class="pickup-form">
+                <h2>Reserve Your Pickup</h2>
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your name">
+                </div>
+
+                <div class="form-group">
+                    <label>Order ID</label>
+                    <input type="text" placeholder="Enter order number">
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Pickup Date</label>
+                    <input type="date">
+                </div>
+
+                <div class="form-group">
+                    <label>Pickup Time</label>
+                    <select>
+                        <option>10:00 AM - 12:00 PM</option>
+                        <option>12:00 PM - 2:00 PM</option>
+                        <option>2:00 PM - 4:00 PM</option>
+                        <option>4:00 PM - 6:00 PM</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="pickup-btn">Confirm Pickup</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+        fetch('header.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('header-placeholder').innerHTML = data;
+            });
+
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-placeholder').innerHTML = data;
+            });
+    </script>
+
+</body>
+</html>

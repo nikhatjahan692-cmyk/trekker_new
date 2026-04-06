@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Impact | Trekker</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .hero {
+            background: url('images/banner2.jpg') center/cover no-repeat;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.35);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            font-family: serif;
+        }
+
+        .section {
+            max-width: 1000px;
+            margin: 100px auto;
+            text-align: center;
+            padding: 0 30px;
+        }
+
+        .section h2 {
+            font-size: 3rem;
+            font-family: serif;
+            margin-bottom: 30px;
+        }
+
+        .section p {
+            line-height: 2;
+            color: #555;
+            font-size: 1.1rem;
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            padding: 80px 60px;
+            text-align: center;
+        }
+
+        .impact-card h3 {
+            font-size: 1.7rem;
+            font-family: serif;
+            margin: 15px 0;
+        }
+
+        .impact-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .banner-image {
+            height: 400px;
+            background: url('images/banner1.jpg') center/cover no-repeat;
+            margin: 60px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div id="header-placeholder"></div>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Social Impact</h1>
+        <p>Purpose beyond products.</p>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Creating Meaningful Change</h2>
+    <p>
+        At Trekker, we believe style should also create impact.
+        Through responsible sourcing, community support, and sustainable choices,
+        we strive to build a better future.
+    </p>
+</section>
+
+<section class="impact-grid">
+    <div class="impact-card">
+        <h3>🌱 Sustainability</h3>
+        <p>Using thoughtful materials and long-lasting designs.</p>
+    </div>
+
+    <div class="impact-card">
+        <h3>🤝 Community</h3>
+        <p>Supporting local initiatives and small artisan communities.</p>
+    </div>
+
+    <div class="impact-card">
+        <h3>✨ Responsibility</h3>
+        <p>Creating products that reduce waste and encourage longevity.</p>
+    </div>
+</section>
+
+<section class="banner-image"></section>
+
+<div id="footer-placeholder"></div>
+
+<script>
+fetch('header.html')
+.then(res => res.text())
+.then(data => document.getElementById('header-placeholder').innerHTML = data);
+
+fetch('footer.html')
+.then(res => res.text())
+.then(data => document.getElementById('footer-placeholder').innerHTML = data);
+</script>
+
+</body>
+</html>

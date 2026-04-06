@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Track Order | Trekker</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+/* TRACK ORDER PAGE */
+
+.track-container{
+max-width:700px;
+margin:80px auto;
+text-align:center;
+}
+
+.track-container h1{
+font-family:"Playfair Display";
+margin-bottom:20px;
+}
+
+.track-container p{
+color:#666;
+margin-bottom:40px;
+}
+
+.track-form{
+display:flex;
+gap:10px;
+justify-content:center;
+margin-bottom:40px;
+}
+
+.track-form input{
+padding:12px;
+width:200px;
+border:1px solid #ccc;
+}
+
+.track-form button{
+padding:12px 20px;
+background:black;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.status-box{
+display:none;
+margin-top:40px;
+}
+
+/* ORDER TIMELINE */
+
+.timeline{
+display:flex;
+justify-content:space-between;
+margin-top:40px;
+position:relative;
+}
+
+.timeline::before{
+content:"";
+position:absolute;
+top:12px;
+left:0;
+right:0;
+height:2px;
+background:#ddd;
+z-index:0;
+}
+
+.timeline::after {
+content:"";
+position:absolute;
+top:12px;
+left:0;
+width: 0%; /* Dynamic width */
+height:2px;
+background:black;
+z-index:1;
+transition: width 0.3s ease;
+}
+
+.timeline[data-progress="0"]::after { width: 0%; }
+.timeline[data-progress="25"]::after { width: 25%; }
+.timeline[data-progress="50"]::after { width: 50%; }
+.timeline[data-progress="75"]::after { width: 75%; }
+.timeline[data-progress="100"]::after { width: 100%; }
+
+.step{
+text-align:center;
+position:relative;
+z-index:2;
+background: white;
+padding: 0 10px;
+}
+
+.step span{
+display:block;
+width:25px;
+height:25px;
+border-radius:50%;
+background:#ccc;
+margin:0 auto 10px;
+}
+
+.step.active span{
+background:black;
+}
+
+.step p{
+font-size:12px;
+}
+
+@media(max-width: 600px){
+  .track-form {
+    flex-direction: column;
+    padding: 0 20px;
+  }
+  .track-form input, .track-form button {
+    width: 100%;
+  }
+  .timeline {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .step p {
+    font-size: 10px;
+  }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- GLOBAL HEADER -->
+<div id="header"></div>
+
+
+<!-- TRACK ORDER -->
+
+<section class="track-container">
+
+<h1>Track Your Order</h1>
+
+<p>Enter your order ID and email to check your delivery status.</p>
+
+<div class="track-form">
+<input type="text" id="trackOrderId" placeholder="Order ID">
+<input type="email" id="trackEmail" placeholder="Email Address">
+<button id="trackBtn">Track Order</button>
+</div>
+
+<!-- STATUS -->
+<div class="status-box" id="statusBox" style="display:none; position:relative;">
+<h3 id="trackResultTitle">Your Order Status</h3>
+<h4 id="trackResultStatus" style="color:#64748b; font-weight:400; margin-bottom: 30px;">Status: Pending</h4>
+
+<div class="timeline" id="timelineContainer">
+
+<div class="step" id="stepPlaced">
+<span></span>
+<p>Order Placed</p>
+</div>
+
+<div class="step" id="stepPacked">
+<span></span>
+<p>Packed</p>
+</div>
+
+<div class="step" id="stepShipped">
+<span></span>
+<p>Shipped</p>
+</div>
+
+<div class="step" id="stepOut">
+<span></span>
+<p>Out for Delivery</p>
+</div>
+
+<div class="step" id="stepDelivered">
+<span></span>
+<p>Delivered</p>
+</div>
+
+</div>
+</div>
+
+</section>
+
+<script type="module" src="js/track.js?v=692"></script>
+<script src="js/script.js?v=692"></script>
+
+<!-- GLOBAL FOOTER -->
+<div id="footer"></div>
+
+</body>
+
+</html>
